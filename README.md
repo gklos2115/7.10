@@ -1,1 +1,2 @@
-# 7.10
+# Grzegorz Kłos
+# Marcus Lakotko-Jozwik
